@@ -13,10 +13,6 @@
 
 </div>
 
-> [!NOTE]
-> **Phạm vi sử dụng:** Học tập, phân tích thế cờ, luyện khai cuộc và rèn tư duy chiến thuật. Không sử dụng để gian lận trong các ván đấu trực tuyến có xếp hạng.
-> - Phiên bản dành cho **Windows PC**: [duckconvitt/duckchess](https://github.com/duckconvitt/duckchess)
-
 ---
 
 ## Tải về & Cài đặt nhanh (`duckchess-live.apk`)
